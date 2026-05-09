@@ -1,0 +1,126 @@
+{
+    padding: 0;
+    margin: 0;
+     box-sizing: border-box
+}
+body
+{ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+}
+header
+{
+    background-color: #9a9395;
+    color: +++rgb(74, 143, 233);
+    padding: 15px 50px;
+}
+
+nav ul
+
+{list-style: none;}
+display: flex;
+justify-content: flex-end;
+gap: 30px;
+}
+nav ul li a
+{
+    color: rgb(192, 136, 136);
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+
+}
+nav ul li a:hover
+{
+    color: #3498DB;
+}
+
+    #hero {
+    background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600'); 
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#hero h1 {
+    font-size: 40px;
+    color: white; 
+    margin-bottom: 10px;
+}
+
+#hero p {
+    font-size: 20px;
+    color: #ecf0f1; 
+}
+
+/* --- 4. THE ABOUT US SECTION --- */
+#content {
+    padding: 50px;
+    max-width: 800px; /* Stops the text from getting too wide on big screens */
+    margin: 0 auto; /* Centers the text box */
+    text-align: left;
+}
+
+#content h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* --- 5. THE FOOTER --- */
+footer {
+    background-color: #0a0e0e; /* Matches the nav bar */
+    color: rgba(18, 13, 13, 0.655);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin-bottom: 5px; /* Small space between social media lines */
+    font-size: 14px;
+}
+
+/* =========================================
+   THE RESPONSIVE MAGIC TRICK!
+   ========================================= */
+@media (max-width: 768px) {
+    
+    /* When the screen is small, stack the menu links vertically */
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* Make the welcome text slightly smaller on phones */
+    #hero h1 {
+        font-size: 28px;
+    }
+    
+}
+.social-icons {
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    color: rgb(47, 73, 201);
+    font-size: 28px;
+    margin: 0 10px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #2579b0;
+    transform: scale(1.3); 
+}
+
+
+
+
